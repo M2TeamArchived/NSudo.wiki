@@ -33,27 +33,4 @@ but sorry I will not relicense such a big part of the project under MIT.
 
 Nevertheless some say that headers cannot be copyrighted and have copied 
 phnt verbatim anyway without asking me. So do what you will...
-
-For that reason（So do what you will...）,
-
-I/We want to thank for the author and want to give others convenience.
-I/We don't distributed the following headers under any license.
-
-NSudo Source Root/NSudoSDK/M2.Native.hpp
-NSudo Source Root/NSudoSDK/M2.WinSta.hpp
-NSudo Source Root/NSudoSDK/M2.NSudoLib.h
-NSudo Source Root/NSudoSDK/M2.WindowsStationAPI.h
-
-So do what you will...
-
-I/We hope you can introduce the Process Hacker to others if you can.
-http://processhacker.sourceforge.net/
-
-Process Hacker is a good process viewer.
-It have the best 3rd-party Native API definations (the PHNT lib)
-
-If you only want to get the Native API definations, you can go to
-https://github.com/Chuyu-Team/NativeLib
-
-I will update the NativeLib project it if in need.
 ```
