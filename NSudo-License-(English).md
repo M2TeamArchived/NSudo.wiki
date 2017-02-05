@@ -27,7 +27,7 @@ THE SOFTWARE.
 ```
 In additons, 
 
-I/We don't prohibit that you release the 3rd-NSudo by using my/our name. 
+I/We prohibit that you release the 3rd-NSudo by using my/our name. 
 
 I/We hope you can rename it, because it's not my/our tools.
 
