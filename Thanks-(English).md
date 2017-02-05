@@ -7,7 +7,7 @@ raymai97
 ```
 mingkuang(Chuyu Team)
 ```
-###Process Hacker's author(NSudo uses Process Hacker's NTAPI definations)
+###Process Hacker's author(PHNT library)
 ```
 Wen Jia Liu
 ```
