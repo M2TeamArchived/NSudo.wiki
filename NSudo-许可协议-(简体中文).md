@@ -30,32 +30,13 @@ THE SOFTWARE.
 
 如果想在Readme感激我（们）的话；我（们）会非常高兴的
 
-但也有例外
-
-第三方库许可：[https://github.com/M2Team/NSudo/wiki/第三方库许可 (简体中文)](https://github.com/M2Team/NSudo/wiki/第三方库许可 (简体中文))
-
-由于对Process Hacker作者的感激；也出于想方便众人的考量
-
-我（们）在以下使用到PHNT库成果的头文件不做任何的开源协议限制
+## 例外
+### 
+### 第三方库许可：[https://github.com/M2Team/NSudo/wiki/第三方库许可 (简体中文)](https://github.com/M2Team/NSudo/wiki/第三方库许可 (简体中文))
+### 不做开源协议限制的头文件
+由于对Process Hacker作者的感激；也出于想方便众人的考量；于是在以下使用到PHNT库成果的头文件不做任何的开源协议限制
 
 ```
 NSudo代码根/NSudoSDK/M2.NSudoLib.h (原M2.Native.hpp)
 NSudo代码根/NSudoSDK/M2.WindowsStationAPI.h (原M2.WinSta.hpp) 
 ```
-
-随便你们用，当然如果可以的话，
-
-希望你们可以安利（宣传）下Process Hacker项目
-
-http://processhacker.sourceforge.net/
-
-这是一个非常不错的进程查看器
-
-里面拥有除了微软外最齐全的ring3模式的Native API定义（即PHNT库）
-
-如果你们只要纯粹的Native API定义的话，请参考这里 
-
-https://github.com/Chuyu-Team/NativeLib
-
-这个库我也会随时更新
-
