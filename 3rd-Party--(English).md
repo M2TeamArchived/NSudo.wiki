@@ -6,8 +6,8 @@ VC LTL 是一个开源的第三方修改VC库，大家都可以免费，无条�
 ——mingkuang
 ```
 
-##PHNT Library in Process Hacker ([http://processhacker.sourceforge.net/](http://processhacker.sourceforge.net/))
+##PHNT library in Process Hacker ([http://processhacker.sourceforge.net/](http://processhacker.sourceforge.net/))
 ```
-Project homepage：http://processhacker.sourceforge.net/
-Introduction and authorization:
+For more information, please browse
 https://github.com/M2Team/NSudo/wiki/NSudo-License-(English)
+```
