@@ -1,5 +1,5 @@
 ##VC-LTL
- ([https://github.com/Chuyu-Team/VC-LTL](https://github.com/Chuyu-Team/VC-LTL))
+### Website: [https://github.com/Chuyu-Team/VC-LTL](https://github.com/Chuyu-Team/VC-LTL)
 ```
 VC LTL 是一个开源的第三方修改VC库，大家都可以免费，无条件，甚至是用于商业环境。
 本库基于VC140修改，所以也同样适用Common Public License协议。
@@ -8,7 +8,7 @@ VC LTL 是一个开源的第三方修改VC库，大家都可以免费，无条�
 ```
 
 ##PHNT library in Process Hacker 
-([http://processhacker.sourceforge.net/](http://processhacker.sourceforge.net/))
+### Website: [http://processhacker.sourceforge.net/](http://processhacker.sourceforge.net/)
 ```
 For more information, please browse
 https://github.com/M2Team/NSudo/wiki/NSudo-License-(English)
