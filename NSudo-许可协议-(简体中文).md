@@ -31,8 +31,7 @@ THE SOFTWARE.
 如果想在Readme感激我（们）的话；我（们）会非常高兴的
 
 ## 例外
-### 
-### 第三方库许可：[https://github.com/M2Team/NSudo/wiki/第三方库许可 (简体中文)](https://github.com/M2Team/NSudo/wiki/第三方库许可 (简体中文))
+### 第三方库许可：[第三方库许可 (简体中文)](第三方库许可 (简体中文))
 ### 不做开源协议限制的头文件
 由于对Process Hacker作者的感激和出于方便众人的考量，于是在以下使用到PHNT库成果的头文件不做任何的开源协议限制
 
