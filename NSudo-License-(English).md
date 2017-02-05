@@ -35,7 +35,7 @@ I/We would be very happy if you want to thank me/us in Readme.
 
 ## Exceptions
 ### 
-### 3rd Party License：[3rd-Party-Library-License-(English)]3rd-Party-Library-License-(English))
+### 3rd Party License：[3rd-Party-Library-License-(English)](3rd-Party-Library-License-(English))
 ### No license header file list
 I/We want to thank for the Process hacker's author and want to give others convenience.
 So I/We don't distributed the following headers under any license.
